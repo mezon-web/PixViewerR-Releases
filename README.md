@@ -39,7 +39,7 @@
 
 形式や圧縮方法によっては開けないファイルがあります。
 
-## はじめて使うとき
+## 起動方法
 
 1. Windows x64 に [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) の 10.0.12 以降の 10.0 系を用意します。
 2. [7z ファイル](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.70.0/PixViewerR-v0.70.0-win-x64.7z)をダウンロードし、[7-Zip](https://www.7-zip.org/) などで書き込み可能なフォルダーに全体を展開します。
