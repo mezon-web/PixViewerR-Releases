@@ -1,4 +1,4 @@
-# PixViewerR v0.69.0
+# PixViewerR v0.70.0
 
 Windows x64 用のポータブル画像・漫画ビューアです。
 

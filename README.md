@@ -6,9 +6,9 @@
 
 開発・発行　Mezon-R　© 2026 Mezon-R
 
-**[最新版をダウンロード（v0.69.0・Windows x64・7z・13.6 MB）](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.69.0/PixViewerR-v0.69.0-win-x64.7z)**
+**[最新版をダウンロード（v0.70.0・Windows x64・7z・13.6 MB）](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.70.0/PixViewerR-v0.70.0-win-x64.7z)**
 
-[SHA-256](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.69.0/PixViewerR-v0.69.0-win-x64.7z.sha256) · [更新履歴](CHANGELOG.md) · [検証結果](docs/verification/v0.69.0.md) · [過去のリリース](https://github.com/mezon-web/PixViewerR-Releases/releases)
+[SHA-256](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.70.0/PixViewerR-v0.70.0-win-x64.7z.sha256) · [更新履歴](CHANGELOG.md) · [検証結果](docs/verification/v0.70.0.md) · [過去のリリース](https://github.com/mezon-web/PixViewerR-Releases/releases)
 
 ![フォルダーを開いたときのサムネイル一覧](assets/main.png)
 
@@ -42,7 +42,7 @@
 ## はじめて使うとき
 
 1. Windows x64 に [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) の 10.0.12 以降の 10.0 系を用意します。
-2. [7z ファイル](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.69.0/PixViewerR-v0.69.0-win-x64.7z)をダウンロードし、[7-Zip](https://www.7-zip.org/) などで書き込み可能なフォルダーに全体を展開します。
+2. [7z ファイル](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.70.0/PixViewerR-v0.70.0-win-x64.7z)をダウンロードし、[7-Zip](https://www.7-zip.org/) などで書き込み可能なフォルダーに全体を展開します。
 3. `PixViewerR.exe` を起動して、フォルダーや書庫をドロップします。F1 でヘルプが開きます。
 
 アプリ本体のインストールは不要です。設定・履歴・ブックマークは EXE の隣の `UserData` に保存されます。更新するときはアプリを閉じ、`UserData` をバックアップしてから新しい展開先にフォルダーごとコピーしてください。
