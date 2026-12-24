@@ -1,12 +1,12 @@
 <img src="assets/PixViewerR.png" width="64" alt="PixViewerR アイコン">
 
-# PixViewerR
+# PixViewerR　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=UGl4Vmlld2VyUg)</sup></sub>
 
 画像フォルダーや漫画の書庫を開き、サムネイルで探して見開きで読める Windows 向けのポータブルビューアです。
 
 **[本体をダウンロード](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.70.0/PixViewerR-v0.70.0-win-x64.7z)**　｜　v0.70.0・Windows x64・7z・約13.6 MB
 
-[操作ガイド](docs/usage.md)　｜　[検証結果](docs/verification/v0.70.0.md)　｜　[更新内容](https://github.com/mezon-web/PixViewerR-Releases/releases/tag/v0.70.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/PixViewerR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.70.0/PixViewerR-v0.70.0-win-x64.7z.sha256)
+<sup>[操作ガイド](docs/usage.md)　｜　[検証結果](docs/verification/v0.70.0.md)　｜　[更新内容](https://github.com/mezon-web/PixViewerR-Releases/releases/tag/v0.70.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/PixViewerR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/PixViewerR-Releases/releases/download/v0.70.0/PixViewerR-v0.70.0-win-x64.7z.sha256)</sup>
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) の **10.0.12以降の10.0系** が必要です。
 
